@@ -1,0 +1,29 @@
+MAC PLAYER PRO v1.2.40 | COMMUNITY TEST BUILD
+
+ΕΛΛΗΝΙΚΑ
+Η v1.2.40 συνεχίζει τη σειρά δοκιμών του Mac Player PRO. Η εφαρμογή ανοίγει πάντα σε Mini λειτουργία. Το πλήκτρο σημαίας δίπλα στην «Εμφάνιση» ανοίγει τις πληροφορίες, την επιλογή γλώσσας και το πλήρες εγχειρίδιο στα Ελληνικά ή Αγγλικά. Τα εγχειρίδια περιλαμβάνονται πλέον και μέσα στην εφαρμογή.
+
+Το αστέρι Αγαπημένων διατίθεται πλέον και στα βίντεο, με κοινή αποθήκευση μέσω της ετικέτας «Αγαπημένο». Το εικονίδιο της εφαρμογής ανανεώθηκε με την ονομασία Mac Player PRO.
+
+Παρακαλούμε δοκιμάστε:
+1. Εκκίνηση εφαρμογής και επιβεβαίωση ότι ανοίγει σε Mini.
+2. Εναλλαγή Mini / Extended και επανεκκίνηση.
+3. Άνοιγμα του πλήρους εγχειριδίου και αλλαγή γλώσσας από το πλήκτρο σημαίας.
+4. Προσθήκη και αφαίρεση Αγαπημένου σε μουσικό αρχείο και σε βίντεο.
+5. Αναπαραγωγή, επόμενο, προηγούμενο, διακοπή και μεγέθυνση βίντεο.
+
+ENGLISH
+v1.2.40 continues the Mac Player PRO community test series. The app always opens in Mini mode. The flag button next to Appearance opens About, language selection and the complete Greek or English manual. Both manuals are bundled inside the app.
+
+The Favorite star is now available for videos as well as music, using the same persistent “Αγαπημένο” label. The application icon has been refreshed with the Mac Player PRO name.
+
+Please test:
+1. Launch the app and confirm it opens in Mini mode.
+2. Switch between Mini and Extended, then relaunch.
+3. Open the complete manual and change language using the flag button.
+4. Add and remove Favorite on both a music file and a video.
+5. Test playback, next, previous, stop and video enlargement.
+
+CREDITS / ΣΥΝΤΕΛΕΣΤΕΣ
+Product idea, design, specifications and testing / Ιδέα, σχεδιασμός, προδιαγραφές και δοκιμές: Βασίλειος Γκέκας.
+AI-assisted development support, code analysis and documentation / Υποστήριξη ανάπτυξης με τεχνητή νοημοσύνη, ανάλυση κώδικα και τεκμηρίωση: ChatGPT (OpenAI).

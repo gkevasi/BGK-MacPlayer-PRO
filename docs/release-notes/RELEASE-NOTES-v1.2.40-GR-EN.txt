@@ -1,0 +1,22 @@
+MAC PLAYER PRO v1.2.40
+ΑΛΛΑΓΕΣ / CHANGES
+
+ΕΛΛΗΝΙΚΑ
+• Η εφαρμογή ξεκινά πλέον πάντα σε Mini λειτουργία, ανεξάρτητα από την προηγούμενη επιλογή.
+• Το κουμπί ανάμεσα στην «Εμφάνιση» και τον «Φάκελο» χρησιμοποιεί τη σημαία της επιλεγμένης γλώσσας και ανοίγει τις πληροφορίες, την επιλογή γλώσσας και το πλήρες εγχειρίδιο.
+• Το πλήρες ελληνικό και αγγλικό εγχειρίδιο ενσωματώνονται στους πόρους της εφαρμογής και είναι διαθέσιμα τόσο στην πρώτη εκκίνηση όσο και αργότερα.
+• Το αστέρι Αγαπημένων εμφανίζεται πλέον και στα βίντεο. Η επιλογή αποθηκεύεται ως ετικέτα «Αγαπημένο», όπως και στα μουσικά αρχεία.
+• Ανανεώθηκε το εικονίδιο της εφαρμογής, αφαιρώντας την παλιά ένδειξη «MacPlayer 2.0» και χρησιμοποιώντας την ονομασία «Mac Player PRO».
+• Διατηρήθηκαν οι λειτουργίες αναπαραγωγής μουσικής και βίντεο, η μεγέθυνση βίντεο και οι προηγούμενες διορθώσεις.
+
+ENGLISH
+• The app now always launches in Mini mode, regardless of the previously selected mode.
+• The button between Appearance and Folder displays the selected language flag and opens About, language selection and the complete manual.
+• The complete Greek and English manuals are bundled as app resources and are available on first launch and later.
+• The Favorite star is now also displayed for videos. It uses the same persistent “Αγαπημένο” label as music files.
+• The application icon has been refreshed, removing the old “MacPlayer 2.0” wording and using “Mac Player PRO”.
+• Music/video playback, video enlargement and previous fixes are retained.
+
+ΣΥΝΤΕΛΕΣΤΕΣ / CREDITS
+Ιδέα, σχεδιασμός, προδιαγραφές και δοκιμές / Product idea, design, specifications and testing: Βασίλειος Γκέκας.
+Υποστήριξη ανάπτυξης, ανάλυση κώδικα και τεκμηρίωση με τεχνητή νοημοσύνη / AI-assisted development support, code analysis and documentation: ChatGPT (OpenAI).

@@ -1,0 +1,15 @@
+# Xcode user-specific and generated files
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
+build/
+Release-App/
+*.app/
+*.dSYM/
+*.ipa
+
+# Local editor and temporary files
+*.swp
+*~
