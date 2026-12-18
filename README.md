@@ -1,6 +1,6 @@
 # Mac Player PRO
 
-**Version:** 1.2.40  
+**Version:** 1.2.47  
 **Platform:** macOS  
 **Language:** Greek and English  
 **Project status:** Community test build
@@ -46,9 +46,35 @@ The project archive is source code and documentation, not a copy of the user's p
 
 ## Credits
 
-- **Βασίλειος Γκέκας:** product idea, design, requirements, and testing.
+- **Βασίλειος Γκέκας Κωνσταντίνου:** product idea, design, requirements, and testing.
 - **ChatGPT (OpenAI):** AI-assisted development support, code analysis, and documentation.
 
 ## License
 
 No open-source license has been selected yet. Until a license is added, do not assume permission to reuse, modify, or redistribute this source code.
+
+## Application Screenshots
+
+### 1. Welcome Screen
+![Welcome](screenshots/01-Welcome.png)
+
+### 2. Mini Mode
+![Mini Mode](screenshots/02-Mini-Mode.png)
+
+### 3. Extended Mode
+![Extended Mode](screenshots/03-Extended-Mode.png)
+
+### 4. Playback Preferences
+![Playback Preferences](screenshots/04-Playback-Preferences.png)
+
+### 5. Rank and History
+![Rank and History](screenshots/05-Rank-History.png)
+
+### 6. Tag Editor
+![Tag Editor](screenshots/06-Tag-Editor.png)
+
+### 7. Light Appearance
+![Light Appearance](screenshots/07-Light-Appearance.png)
+
+### 8. Delete Mode
+![Delete Mode](screenshots/08-Delete-Mode.png)
